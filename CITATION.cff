@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper."
+title: "Code and data for The Gambler's Allele: When Mutating More After Failure Can Evolve"
+authors:
+  - family-names: "Ariño de la Rubia"
+    given-names: "Eduardo"
+    affiliation: "Central European University"
+license: ["MIT", "CC-BY-4.0"]
+repository-code: "https://github.com/earino/gamblers-allele"
+date-released: 2026-12-07

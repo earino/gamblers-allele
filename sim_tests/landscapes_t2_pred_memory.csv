@@ -1,0 +1,21 @@
+bad_p,s,land,P_per_1000,predict
+0.05,0.2,cosine,7.95,memory
+0.05,0.2,rugged,7.69,memory
+0.05,0.2,slope,2.2,memory
+0.05,0.2,peaks2,1.85,memory
+0.05,0.2,peaks5,-0.68,no memory
+0.05,1.0,cosine,33.43,memory
+0.05,1.0,rugged,34.69,memory
+0.05,1.0,slope,13.52,memory
+0.05,1.0,peaks2,8.68,memory
+0.05,1.0,peaks5,-6.82,no memory
+0.2,0.2,cosine,7.03,memory
+0.2,0.2,rugged,6.18,memory
+0.2,0.2,slope,3.32,memory
+0.2,0.2,peaks2,-4.15,no memory
+0.2,0.2,peaks5,-2.07,no memory
+0.2,1.0,cosine,42.55,memory
+0.2,1.0,rugged,38.21,memory
+0.2,1.0,slope,15.36,memory
+0.2,1.0,peaks2,-17.98,no memory
+0.2,1.0,peaks5,-23.18,no memory
