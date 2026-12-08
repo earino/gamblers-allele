@@ -7,6 +7,7 @@ numpy, pandas and matplotlib; run scripts with `python -I` from `sim_tests/`.
 | --- | --- |
 | Figure 1, Sections 4.1, 4.2 and 4.5 | `simulation.ipynb` (`sim_fixed.csv`, `sim_recovery.csv`, `sim_evolved.csv`, `sim_linkage.csv`); `plot_fig1_conf.py` draws Figure 1 |
 | Section 4.1, memory and bad years | `sim_tests/badyear.py` (`badyear.csv`) |
+| Section 4.1, the contest gambler imposed on everyone, against identical non-gamblers | `sim_tests/same_gambler.py calibrate`, `main`, `analyze` (`same_gambler_calibrate.csv`, `same_gambler_runs.csv`, `same_gambler_recovery.csv`, `same_gambler.png`); its rare-start contests are `sim_tests/landscapes.py invadebad` (`landscapes_invadebad.csv`, landscape `cosine`); predictions and outcome in `sim_tests/same_gambler_predictions.md` |
 | Section 4.1, genetic algorithm against tuned alternatives | `sim_tests/ea.py compare`, `fair` (`ea_compare.csv`, `ea_fair.csv`) |
 | Table 1 | `sim_tests/sweep.py table` (`table.csv`) |
 | Figure S1 (`figure_S1.png` here), Section 4.2 | `sim_tests/sweep.py map`, `map_memory` (`map.csv`, `map_memory.csv`); `plot_map.py OUT conf` draws it |
