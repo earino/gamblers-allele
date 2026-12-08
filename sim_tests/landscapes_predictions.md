@@ -341,3 +341,15 @@ D_1 0.63, D_3 1.09, D_10 2.3 and D_60 2.3, against D_60 1.81 with the shortfall 
 rule counts 4.1% of generations as stranded, against 5.8%. So the stranded rule alone explains the
 gap: the shortfall rule also counts the end of a recovery, where a jump pays less. The paper now
 states the rule in the Table 3 caption and gives 2.3 beside 1.8 (`stranded_rule_check.csv`).
+
+## Errata (8 December 2026; found by a blind Codex reading of the evidence, then checked)
+
+1. **Memory contests counted fixations, not majorities.** `memory.py` reports a takeover when the rare
+   type fixes. The paper defines a takeover as more than half of the population at the end. Four
+   cells differ (rare type, s, no bad years): memory at s 0.2, r 0.5: 6 fixations, 7 majorities;
+   no memory at s 0.2, r 0.5: 6 and 7; memory at s 1, r 0.5: 16 and 19; no memory at s 1, r 0.25:
+   37 and 38. The paper's Table 2 now uses majorities. No conclusion changes.
+2. **"A(r) changed by at most 0.01" with 120 lags** holds at the values listed (r 0.25 and 0.5), but
+   not at r = 0, where A(0) is the final ratio: rugged 2.392 against 2.424 (+0.032), cosine 2.502
+   against 2.492, slope 3.653 against 3.662, peaks2 0.468 against 0.477, peaks5 0.293 against 0.291.
+   No classification changes.

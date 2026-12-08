@@ -656,3 +656,15 @@ The change rule of DEAP's `SCENARIO_2`, lengths and fitness divided by 10, chang
 imposed gambling was worse than almost no jumps except in 2-D at u 8. The rule predicted no spread
 in all 80 cells and gamblers spread in none (simple rule 16 of 80). This test shows only that the
 rule does not predict false spreading.
+
+## Errata (8 December 2026; found by a blind Codex reading of the evidence, then checked)
+
+1. **Memory contests counted fixations, not majorities.** `memory.py` reports a takeover when the rare
+   type fixes. The paper defines a takeover as more than half of the population at the end. Four
+   cells differ (rare type, s, no bad years): memory at s 0.2, r 0.5: 6 fixations, 7 majorities;
+   no memory at s 0.2, r 0.5: 6 and 7; memory at s 1, r 0.5: 16 and 19; no memory at s 1, r 0.25:
+   37 and 38. The paper's Table 2 now uses majorities. No conclusion changes.
+2. **"A(r) changed by at most 0.01" with 120 lags** holds at the values listed (r 0.25 and 0.5), but
+   not at r = 0, where A(0) is the final ratio: rugged 2.392 against 2.424 (+0.032), cosine 2.502
+   against 2.492, slope 3.653 against 3.662, peaks2 0.468 against 0.477, peaks5 0.293 against 0.291.
+   No classification changes.

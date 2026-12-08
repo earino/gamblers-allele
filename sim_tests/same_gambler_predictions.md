@@ -101,3 +101,54 @@ starts rare under loose linkage.**
 A fix after the runs, not affecting any number or rule: the runner's `analyze` mode lacked the import
 path under `python -I` (the analysis was run directly with the committed script), and the figure's
 labels were replaced by a legend because they overlapped.
+
+## Follow-up: a constant rate matched to the gambler's (written 8 December 2026, before its run)
+
+**Why.** A blind reading of the evidence (a Codex paper written from the data alone) noted that the
+gambler also jumps more often overall (6.47% of births with shifts and bad years, 5.37% with shifts
+only, against 4%). So its benefit could come from jumping more, not from jumping at the right time.
+The strong gambler had a matched-rate control (0.21 against 0.26); the mild one did not.
+
+**Design.** A constant jump rate (s = 0) equal to the gambler's measured mean jump probability in each
+environment (0.064669 and 0.053688, from `same_gambler_runs.csv`), on the same 50 seeds (180000+), so
+it meets exactly the same environments as the gambler and non-gambler runs. Script:
+`same_gambler_matched.py`.
+
+**Decision rule (primary: shifts and bad years).** With d = shortfall of the matched constant minus
+shortfall of the gambler, per seed: ALLOCATION MATTERS if the two-sided Wilcoxon p < 0.05, mean d > 0
+and the bootstrap 95% interval excludes 0; THE CONSTANT RATE IS BETTER if p < 0.05 and mean d < 0;
+otherwise NO DIFFERENCE (more jumps alone explain the benefit). The comparison of the matched constant
+with the non-gambler (does the extra rate alone help?) is reported, not decided.
+
+**Predictions.**
+5. Allocation matters, in both environments. Moderate to high confidence (about 70%): the matched
+   constant spends its extra jumps evenly, including in settled periods, where a jump only costs.
+6. The matched constant does little better than the non-gambler with bad years (the extra settled
+   jumps offset the faster recovery), and somewhat better with shifts only. Low confidence.
+
+### Outcome of the follow-up (8 December 2026; `same_gambler_matched_runs.csv`)
+
+| Environment | Gambler | Matched constant | Non-gambler | Jump probability (gambler = matched) |
+| --- | --- | --- | --- | --- |
+| Shifts and bad years (primary) | 0.2001 | 0.2190 | 0.2075 | 0.0647 against 0.0400 |
+| Shifts only | 0.1916 | 0.2130 | 0.2075 | 0.0537 against 0.0400 |
+
+(Mean long-run shortfall over 50 seeds with identical environments.)
+
+**ALLOCATION MATTERS, in both environments.** With the same mean number of jumps, the gambler's
+shortfall was lower than the matched constant's by 0.0189 with bad years (95% interval 0.0183 to
+0.0194; 8.6%; lower in 50 of 50 pairs; Wilcoxon p = 1.8e-15) and by 0.0214 with shifts only (10.0%;
+50 of 50). **Jumping more without the trigger made the population worse:** the matched constant's
+shortfall was higher than the non-gambler's by 0.0115 with bad years (0 of 50 pairs better) and by
+0.0055 with shifts only (1 of 50 better). So the gambler's benefit comes entirely from when it jumps.
+
+**Predictions, scored:**
+5. Allocation matters, in both environments: **held.**
+6. The matched constant does little better than the non-gambler with bad years, and somewhat better
+   with shifts only: **failed.** The extra jumps alone made the population worse in both
+   environments.
+
+**Correction to the outcome above (added 8 December 2026).** The first outcome says the gambler
+population's shortfall was higher "in the first three generations (lags 0 to 2: the jumps cost at
+once)". Lag 0 is measured before that generation's offspring jump, so the difference at lag 0 cannot
+be a cost of those jumps; only lags 1 and 2 show it. (Noted by the blind Codex reading.)
