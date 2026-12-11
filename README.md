@@ -1,4 +1,4 @@
-# Code and data for "The Gambler's Allele: When Mutating More After Failure Can Evolve"
+# Code and data for "The Gambler's Allele: When Can Failure-Triggered Mutation Evolve?"
 
 Every simulation uses fixed seeds; every output row records its parameters. Python 3.11+ with
 numpy, pandas and matplotlib; run scripts with `python -I` from `sim_tests/`.
@@ -42,4 +42,4 @@ Code (`*.py`, `*.ipynb`): MIT License (`LICENSE`). Data, figures and text (`*.cs
 
 ## Citation
 
-Eduardo Ariño de la Rubia. The Gambler's Allele: When Mutating More After Failure Can Evolve. 2026. The code and data are at https://github.com/earino/gamblers-allele.
+Eduardo Ariño de la Rubia. The Gambler's Allele: When Can Failure-Triggered Mutation Evolve? 2026. The code and data are at https://github.com/earino/gamblers-allele.

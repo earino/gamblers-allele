@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code or data, please cite the paper."
-title: "Code and data for The Gambler's Allele: When Mutating More After Failure Can Evolve"
+title: "Code and data for The Gambler's Allele: When Can Failure-Triggered Mutation Evolve?"
 authors:
   - family-names: "Ariño de la Rubia"
     given-names: "Eduardo"
